@@ -1,0 +1,21 @@
+{
+  "sessionId": "35ed331c-f9dd-44e2-ac42-417be95fb3a4",
+  "name": "이 저장소(koj3898/doi-study-cafe)는 초5~중3 아이가 혼자 공부하는",
+  "createdAt": "2026-12-17T04:00:04.021Z",
+  "filename": "35ed331c-f9dd-44e2-ac42-417be95fb3a4.json",
+  "geminiStarted": false,
+  "messages": [
+    {
+      "id": "278e94bc-8b80-4486-bece-0537d482d40a",
+      "role": "user",
+      "content": "이 저장소(koj3898/doi-study-cafe)는 초5~중3 아이가 혼자 공부하는 학습 웹이야. AGENTS.md를 먼저 읽고, 너의 역할은 \"화면 점검\"이야. 코드는 고치지 말고 점검 보고서만 써 줘.\n\n1. npm install 후 npm run dev로 실행하고, 태블릿 가로(1180×820)와 휴대폰(390×844) 두 화면 크기에서 확인해.\n2. 홈, 오늘 목표, 진도 지도, 학습 화면(수학·과학·국어 단원 하나씩), 단원 평가, 보호자 화면을 차례로 열어 봐.\n3. 각 화면에서 확인할 것: 글자 잘림·겹침, 버튼 크기(손가락으로 누르기 충분한지), 글자 크기와 색 대비, 그림·도표 깨짐, 국어 지문 두 칸 화면의 스크롤, 아이가 다음에 뭘 눌러야 할지 바로 알 수 있는지.\n4. 문제마다 화면 이름, 화면 크기, 스크린샷, 고칠 점, 중요도(높음·중간·낮음)를 적어서 docs/reviews/antigravity-화면점검-날짜.md 파일로 만들어 줘.\n5. main에 바로 올리지 말고, 새 브랜치로 PR 하나를 올려 줘. 비밀값이나 아이 정보는 절대 넣지 마.",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T04:00:04.640Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
+}
